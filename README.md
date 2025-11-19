@@ -1,0 +1,2 @@
+# begginer
+My first jurney
